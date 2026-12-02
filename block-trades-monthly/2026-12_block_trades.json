@@ -1,106 +1,137 @@
 {
   "mes": "2026-12",
   "dias_procesados": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "total_dias_procesados": 1,
-  "total_tickers": 140,
+  "total_dias_procesados": 2,
+  "total_tickers": 181,
   "ranking_mensual": {
     "top_compradores_netos": [
       {
         "ticker": "MGCTD",
-        "flujo_neto_nominal": 2346000
+        "flujo_neto_nominal": 2491000
+      },
+      {
+        "ticker": "PLC3D",
+        "flujo_neto_nominal": 982624
       },
       {
         "ticker": "BACGD",
-        "flujo_neto_nominal": 908000
+        "flujo_neto_nominal": 905000
       },
       {
         "ticker": "OLC7D",
-        "flujo_neto_nominal": 419814
+        "flujo_neto_nominal": 460107
+      },
+      {
+        "ticker": "TLCPO",
+        "flujo_neto_nominal": 436045
       },
       {
         "ticker": "TLCUD",
         "flujo_neto_nominal": 419668
       },
       {
-        "ticker": "NPCDD",
-        "flujo_neto_nominal": 278819
+        "ticker": "VSCXD",
+        "flujo_neto_nominal": 359000
       },
       {
-        "ticker": "VSCXD",
-        "flujo_neto_nominal": 255000
+        "ticker": "MGCRO",
+        "flujo_neto_nominal": 286000
       },
       {
         "ticker": "DNCAO",
-        "flujo_neto_nominal": 249800
+        "flujo_neto_nominal": 285300
       },
       {
-        "ticker": "YM42D",
-        "flujo_neto_nominal": 236207
-      },
-      {
-        "ticker": "TLCPD",
-        "flujo_neto_nominal": 176036
-      },
-      {
-        "ticker": "YM42O",
-        "flujo_neto_nominal": 148848
+        "ticker": "NPCDD",
+        "flujo_neto_nominal": 278819
       }
     ],
     "top_vendedores_netos": [
       {
+        "ticker": "YFCMD",
+        "flujo_neto_nominal": -2374000
+      },
+      {
         "ticker": "HJCID",
-        "flujo_neto_nominal": -459600
+        "flujo_neto_nominal": -586075
       },
       {
         "ticker": "VSCXO",
-        "flujo_neto_nominal": -408000
+        "flujo_neto_nominal": -470000
       },
       {
-        "ticker": "DNCBD",
-        "flujo_neto_nominal": -293005
+        "ticker": "VBC1D",
+        "flujo_neto_nominal": -419000
       },
       {
         "ticker": "TLCTO",
-        "flujo_neto_nominal": -279435
+        "flujo_neto_nominal": -344684
       },
       {
-        "ticker": "PLC4O",
-        "flujo_neto_nominal": -181000
+        "ticker": "DNCBD",
+        "flujo_neto_nominal": -279119
       },
       {
         "ticker": "TTC9D",
         "flujo_neto_nominal": -180959
       },
       {
+        "ticker": "VSCVD",
+        "flujo_neto_nominal": -168000
+      },
+      {
         "ticker": "OTS2D",
-        "flujo_neto_nominal": -167278
-      },
-      {
-        "ticker": "MGCMO",
-        "flujo_neto_nominal": -128000
-      },
-      {
-        "ticker": "TTCDO",
-        "flujo_neto_nominal": -127000
+        "flujo_neto_nominal": -151968
       },
       {
         "ticker": "YMCJO",
-        "flujo_neto_nominal": -120964
+        "flujo_neto_nominal": -142218
       }
     ]
   },
   "tickers": {
+    "AERBD": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 2,
+      "nominales_compra": 66124,
+      "nominales_venta": 32028,
+      "flujo_neto_nominal": 34096,
+      "ratio_compra_pct": 67.4,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "AERDD": {
+      "operaciones_compra": 5,
+      "operaciones_venta": 2,
+      "nominales_compra": 85000,
+      "nominales_venta": 20000,
+      "flujo_neto_nominal": 65000,
+      "ratio_compra_pct": 81.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "AERDO": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 0,
+      "nominales_compra": 40000,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 40000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
     "ARC1D": {
       "operaciones_compra": 0,
-      "operaciones_venta": 1,
+      "operaciones_venta": 3,
       "nominales_compra": 0,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": -10000,
+      "nominales_venta": 36000,
+      "flujo_neto_nominal": -36000,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "ARC1O": {
       "operaciones_compra": 1,
@@ -113,24 +144,24 @@
       "dias_con_operaciones": 1
     },
     "BACGD": {
-      "operaciones_compra": 70,
-      "operaciones_venta": 0,
-      "nominales_compra": 908000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 908000,
-      "ratio_compra_pct": 100.0,
+      "operaciones_compra": 73,
+      "operaciones_venta": 2,
+      "nominales_compra": 950000,
+      "nominales_venta": 45000,
+      "flujo_neto_nominal": 905000,
+      "ratio_compra_pct": 95.5,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "BACGO": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 3,
       "operaciones_venta": 0,
-      "nominales_compra": 10000,
+      "nominales_compra": 55000,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 10000,
+      "flujo_neto_nominal": 55000,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "BACHD": {
       "operaciones_compra": 3,
@@ -143,22 +174,32 @@
       "dias_con_operaciones": 1
     },
     "BACHO": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 2,
       "operaciones_venta": 1,
-      "nominales_compra": 10000,
+      "nominales_compra": 21000,
       "nominales_venta": 16000,
-      "flujo_neto_nominal": -6000,
-      "ratio_compra_pct": 38.5,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": 5000,
+      "ratio_compra_pct": 56.8,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "BYCHD": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 13,
+      "operaciones_venta": 5,
+      "nominales_compra": 192539,
+      "nominales_venta": 83100,
+      "flujo_neto_nominal": 109439,
+      "ratio_compra_pct": 69.9,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "BYCHO": {
+      "operaciones_compra": 0,
       "operaciones_venta": 2,
-      "nominales_compra": 18000,
-      "nominales_venta": 36000,
-      "flujo_neto_nominal": -18000,
-      "ratio_compra_pct": 33.3,
+      "nominales_compra": 0,
+      "nominales_venta": 35970,
+      "flujo_neto_nominal": -35970,
+      "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
     },
@@ -172,22 +213,82 @@
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "CP36D": {
-      "operaciones_compra": 1,
+    "CACEO": {
+      "operaciones_compra": 2,
       "operaciones_venta": 0,
-      "nominales_compra": 17028,
+      "nominales_compra": 24408,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 17028,
+      "flujo_neto_nominal": 24408,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "CP36O": {
-      "operaciones_compra": 3,
+    "CP36D": {
+      "operaciones_compra": 2,
       "operaciones_venta": 0,
-      "nominales_compra": 60636,
+      "nominales_compra": 40699,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 60636,
+      "flujo_neto_nominal": 40699,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "CP36O": {
+      "operaciones_compra": 5,
+      "operaciones_venta": 0,
+      "nominales_compra": 154330,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 154330,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "CP38D": {
+      "operaciones_compra": 2,
+      "operaciones_venta": 0,
+      "nominales_compra": 30000,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 30000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "CS48D": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 12723,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 12723,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "CS50D": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 122867,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 122867,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "CS51D": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
+      "nominales_compra": 0,
+      "nominales_venta": 36500,
+      "flujo_neto_nominal": -36500,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "CS53D": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 150223,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 150223,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
@@ -212,55 +313,65 @@
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
     },
-    "DNC7O": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 2,
-      "nominales_compra": 45400,
-      "nominales_venta": 23000,
-      "flujo_neto_nominal": 22400,
-      "ratio_compra_pct": 66.4,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
-    },
-    "DNCAD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 2,
-      "nominales_compra": 84500,
-      "nominales_venta": 40400,
-      "flujo_neto_nominal": 44100,
-      "ratio_compra_pct": 67.7,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
-    },
-    "DNCAO": {
-      "operaciones_compra": 3,
+    "DNC5O": {
+      "operaciones_compra": 1,
       "operaciones_venta": 0,
-      "nominales_compra": 249800,
+      "nominales_compra": 24000,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 249800,
+      "flujo_neto_nominal": 24000,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "DNCBD": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 14,
-      "nominales_compra": 28114,
-      "nominales_venta": 321119,
-      "flujo_neto_nominal": -293005,
-      "ratio_compra_pct": 8.1,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
-    },
-    "DNCBO": {
+    "DNC7O": {
       "operaciones_compra": 6,
       "operaciones_venta": 3,
-      "nominales_compra": 133584,
-      "nominales_venta": 100000,
-      "flujo_neto_nominal": 33584,
-      "ratio_compra_pct": 57.2,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "nominales_compra": 106900,
+      "nominales_venta": 39900,
+      "flujo_neto_nominal": 67000,
+      "ratio_compra_pct": 72.8,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "DNCAD": {
+      "operaciones_compra": 9,
+      "operaciones_venta": 4,
+      "nominales_compra": 133000,
+      "nominales_venta": 66900,
+      "flujo_neto_nominal": 66100,
+      "ratio_compra_pct": 66.5,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "DNCAO": {
+      "operaciones_compra": 8,
+      "operaciones_venta": 2,
+      "nominales_compra": 311700,
+      "nominales_venta": 26400,
+      "flujo_neto_nominal": 285300,
+      "ratio_compra_pct": 92.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "DNCBD": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 14,
+      "nominales_compra": 42000,
+      "nominales_venta": 321119,
+      "flujo_neto_nominal": -279119,
+      "ratio_compra_pct": 11.6,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
+    },
+    "DNCBO": {
+      "operaciones_compra": 15,
+      "operaciones_venta": 8,
+      "nominales_compra": 324488,
+      "nominales_venta": 210000,
+      "flujo_neto_nominal": 114488,
+      "ratio_compra_pct": 60.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "EAC4D": {
       "operaciones_compra": 1,
@@ -274,13 +385,13 @@
     },
     "EMC1D": {
       "operaciones_compra": 4,
-      "operaciones_venta": 1,
+      "operaciones_venta": 2,
       "nominales_compra": 40000,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 30000,
-      "ratio_compra_pct": 80.0,
+      "nominales_venta": 20000,
+      "flujo_neto_nominal": 20000,
+      "ratio_compra_pct": 66.7,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "EMC1O": {
       "operaciones_compra": 1,
@@ -293,44 +404,74 @@
       "dias_con_operaciones": 1
     },
     "HJCID": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 28,
-      "nominales_compra": 30000,
-      "nominales_venta": 489600,
-      "flujo_neto_nominal": -459600,
-      "ratio_compra_pct": 5.8,
+      "operaciones_compra": 3,
+      "operaciones_venta": 36,
+      "nominales_compra": 40000,
+      "nominales_venta": 626075,
+      "flujo_neto_nominal": -586075,
+      "ratio_compra_pct": 6.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "HJCIO": {
       "operaciones_compra": 0,
+      "operaciones_venta": 6,
+      "nominales_compra": 0,
+      "nominales_venta": 92180,
+      "flujo_neto_nominal": -92180,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
+    },
+    "HJCKD": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 11000,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 11000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "HJCKO": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 0,
+      "nominales_compra": 71000,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 71000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "HJCMD": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 15000,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 15000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "IRCFO": {
+      "operaciones_compra": 0,
       "operaciones_venta": 1,
       "nominales_compra": 0,
-      "nominales_venta": 17000,
-      "flujo_neto_nominal": -17000,
+      "nominales_venta": 13258,
+      "flujo_neto_nominal": -13258,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
     },
-    "HJCKO": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 0,
-      "nominales_compra": 60000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 60000,
-      "ratio_compra_pct": 100.0,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
-    },
     "IRCND": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 0,
-      "nominales_compra": 20000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 20000,
-      "ratio_compra_pct": 100.0,
+      "operaciones_compra": 3,
+      "operaciones_venta": 1,
+      "nominales_compra": 113100,
+      "nominales_venta": 11960,
+      "flujo_neto_nominal": 101140,
+      "ratio_compra_pct": 90.4,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "IRCNO": {
       "operaciones_compra": 1,
@@ -363,33 +504,43 @@
       "dias_con_operaciones": 1
     },
     "IRCPD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 3,
-      "nominales_compra": 94510,
-      "nominales_venta": 42048,
-      "flujo_neto_nominal": 52462,
-      "ratio_compra_pct": 69.2,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 7,
+      "operaciones_venta": 6,
+      "nominales_compra": 107028,
+      "nominales_venta": 78751,
+      "flujo_neto_nominal": 28277,
+      "ratio_compra_pct": 57.6,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "IRCPO": {
-      "operaciones_compra": 4,
-      "operaciones_venta": 1,
-      "nominales_compra": 59061,
-      "nominales_venta": 11347,
-      "flujo_neto_nominal": 47714,
-      "ratio_compra_pct": 83.9,
+      "operaciones_compra": 15,
+      "operaciones_venta": 4,
+      "nominales_compra": 208898,
+      "nominales_venta": 57014,
+      "flujo_neto_nominal": 151884,
+      "ratio_compra_pct": 78.6,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "LOC5D": {
       "operaciones_compra": 1,
-      "operaciones_venta": 0,
+      "operaciones_venta": 1,
       "nominales_compra": 25000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 25000,
-      "ratio_compra_pct": 100.0,
-      "tendencia": "ACUMULACION",
+      "nominales_venta": 37650,
+      "flujo_neto_nominal": -12650,
+      "ratio_compra_pct": 39.9,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
+    },
+    "LOC5O": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 1,
+      "nominales_compra": 12250,
+      "nominales_venta": 12000,
+      "flujo_neto_nominal": 250,
+      "ratio_compra_pct": 50.5,
+      "tendencia": "NEUTRO",
       "dias_con_operaciones": 1
     },
     "LOC6D": {
@@ -413,24 +564,24 @@
       "dias_con_operaciones": 1
     },
     "LQC1D": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 2,
       "operaciones_venta": 0,
-      "nominales_compra": 10000,
+      "nominales_compra": 31000,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 10000,
+      "flujo_neto_nominal": 31000,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "LQC1O": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 2,
       "operaciones_venta": 0,
-      "nominales_compra": 13000,
+      "nominales_compra": 25000,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 13000,
+      "flujo_neto_nominal": 25000,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "LUC5D": {
       "operaciones_compra": 0,
@@ -443,34 +594,34 @@
       "dias_con_operaciones": 1
     },
     "MCC1D": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 1,
-      "nominales_compra": 0,
-      "nominales_venta": 17500,
-      "flujo_neto_nominal": -17500,
-      "ratio_compra_pct": 0.0,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 3,
+      "operaciones_venta": 2,
+      "nominales_compra": 44994,
+      "nominales_venta": 33493,
+      "flujo_neto_nominal": 11501,
+      "ratio_compra_pct": 57.3,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "MCC2D": {
-      "operaciones_compra": 0,
+      "operaciones_compra": 2,
       "operaciones_venta": 1,
-      "nominales_compra": 0,
+      "nominales_compra": 99254,
       "nominales_venta": 20000,
-      "flujo_neto_nominal": -20000,
-      "ratio_compra_pct": 0.0,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": 79254,
+      "ratio_compra_pct": 83.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "MCC3D": {
       "operaciones_compra": 1,
-      "operaciones_venta": 5,
+      "operaciones_venta": 7,
       "nominales_compra": 25000,
-      "nominales_venta": 57554,
-      "flujo_neto_nominal": -32554,
-      "ratio_compra_pct": 30.3,
+      "nominales_venta": 88694,
+      "flujo_neto_nominal": -63694,
+      "ratio_compra_pct": 22.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MCC3O": {
       "operaciones_compra": 1,
@@ -483,91 +634,111 @@
       "dias_con_operaciones": 1
     },
     "MGCMD": {
-      "operaciones_compra": 7,
-      "operaciones_venta": 6,
-      "nominales_compra": 101000,
-      "nominales_venta": 78000,
-      "flujo_neto_nominal": 23000,
-      "ratio_compra_pct": 56.4,
+      "operaciones_compra": 13,
+      "operaciones_venta": 15,
+      "nominales_compra": 161000,
+      "nominales_venta": 179000,
+      "flujo_neto_nominal": -18000,
+      "ratio_compra_pct": 47.4,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MGCMO": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 13,
-      "nominales_compra": 23000,
-      "nominales_venta": 151000,
-      "flujo_neto_nominal": -128000,
-      "ratio_compra_pct": 13.2,
+      "operaciones_compra": 11,
+      "operaciones_venta": 20,
+      "nominales_compra": 113000,
+      "nominales_venta": 224000,
+      "flujo_neto_nominal": -111000,
+      "ratio_compra_pct": 33.5,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MGCOD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 6,
-      "nominales_compra": 60000,
-      "nominales_venta": 110000,
-      "flujo_neto_nominal": -50000,
-      "ratio_compra_pct": 35.3,
+      "operaciones_compra": 12,
+      "operaciones_venta": 14,
+      "nominales_compra": 120000,
+      "nominales_venta": 200000,
+      "flujo_neto_nominal": -80000,
+      "ratio_compra_pct": 37.5,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MGCOO": {
-      "operaciones_compra": 8,
-      "operaciones_venta": 3,
-      "nominales_compra": 98000,
-      "nominales_venta": 43000,
-      "flujo_neto_nominal": 55000,
-      "ratio_compra_pct": 69.5,
+      "operaciones_compra": 16,
+      "operaciones_venta": 12,
+      "nominales_compra": 186000,
+      "nominales_venta": 165000,
+      "flujo_neto_nominal": 21000,
+      "ratio_compra_pct": 53.0,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
+    },
+    "MGCQD": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 0,
+      "nominales_compra": 106500,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 106500,
+      "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "MGCRD": {
-      "operaciones_compra": 12,
-      "operaciones_venta": 15,
-      "nominales_compra": 120000,
-      "nominales_venta": 150000,
-      "flujo_neto_nominal": -30000,
-      "ratio_compra_pct": 44.4,
+      "operaciones_compra": 28,
+      "operaciones_venta": 32,
+      "nominales_compra": 285000,
+      "nominales_venta": 352000,
+      "flujo_neto_nominal": -67000,
+      "ratio_compra_pct": 44.7,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MGCRO": {
-      "operaciones_compra": 22,
-      "operaciones_venta": 14,
-      "nominales_compra": 239000,
-      "nominales_venta": 161000,
-      "flujo_neto_nominal": 78000,
-      "ratio_compra_pct": 59.8,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 73,
+      "operaciones_venta": 39,
+      "nominales_compra": 775000,
+      "nominales_venta": 489000,
+      "flujo_neto_nominal": 286000,
+      "ratio_compra_pct": 61.3,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "MGCTD": {
-      "operaciones_compra": 32,
-      "operaciones_venta": 10,
-      "nominales_compra": 2547000,
-      "nominales_venta": 201000,
-      "flujo_neto_nominal": 2346000,
-      "ratio_compra_pct": 92.7,
+      "operaciones_compra": 47,
+      "operaciones_venta": 16,
+      "nominales_compra": 2782000,
+      "nominales_venta": 291000,
+      "flujo_neto_nominal": 2491000,
+      "ratio_compra_pct": 90.5,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MGCTO": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 3,
-      "nominales_compra": 24000,
-      "nominales_venta": 34000,
-      "flujo_neto_nominal": -10000,
-      "ratio_compra_pct": 41.4,
+      "operaciones_compra": 5,
+      "operaciones_venta": 4,
+      "nominales_compra": 56000,
+      "nominales_venta": 46000,
+      "flujo_neto_nominal": 10000,
+      "ratio_compra_pct": 54.9,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "MIC6D": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 1,
+      "nominales_compra": 20000,
+      "nominales_venta": 10000,
+      "flujo_neto_nominal": 10000,
+      "ratio_compra_pct": 66.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "MR46O": {
       "operaciones_compra": 0,
       "operaciones_venta": 1,
       "nominales_compra": 0,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": -10000,
+      "nominales_venta": 11330,
+      "flujo_neto_nominal": -11330,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
@@ -592,6 +763,16 @@
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
+    "NPCED": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
+      "nominales_compra": 0,
+      "nominales_venta": 60000,
+      "flujo_neto_nominal": -60000,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
     "OLC6D": {
       "operaciones_compra": 2,
       "operaciones_venta": 1,
@@ -603,54 +784,94 @@
       "dias_con_operaciones": 1
     },
     "OLC7D": {
-      "operaciones_compra": 26,
-      "operaciones_venta": 7,
-      "nominales_compra": 557089,
-      "nominales_venta": 137275,
-      "flujo_neto_nominal": 419814,
-      "ratio_compra_pct": 80.2,
+      "operaciones_compra": 32,
+      "operaciones_venta": 13,
+      "nominales_compra": 671371,
+      "nominales_venta": 211264,
+      "flujo_neto_nominal": 460107,
+      "ratio_compra_pct": 76.1,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "OLC7O": {
-      "operaciones_compra": 8,
-      "operaciones_venta": 1,
-      "nominales_compra": 144456,
-      "nominales_venta": 16690,
-      "flujo_neto_nominal": 127766,
-      "ratio_compra_pct": 89.6,
+      "operaciones_compra": 14,
+      "operaciones_venta": 3,
+      "nominales_compra": 265504,
+      "nominales_venta": 39833,
+      "flujo_neto_nominal": 225671,
+      "ratio_compra_pct": 87.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "OT41O": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 13008,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 13008,
+      "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "OTS2D": {
-      "operaciones_compra": 5,
+      "operaciones_compra": 6,
       "operaciones_venta": 14,
-      "nominales_compra": 106700,
+      "nominales_compra": 122010,
       "nominales_venta": 273978,
-      "flujo_neto_nominal": -167278,
-      "ratio_compra_pct": 28.0,
+      "flujo_neto_nominal": -151968,
+      "ratio_compra_pct": 30.8,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
-    "OTS6D": {
-      "operaciones_compra": 14,
-      "operaciones_venta": 3,
-      "nominales_compra": 163896,
-      "nominales_venta": 71000,
-      "flujo_neto_nominal": 92896,
-      "ratio_compra_pct": 69.8,
+    "OTS2O": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 1,
+      "nominales_compra": 40000,
+      "nominales_venta": 10738,
+      "flujo_neto_nominal": 29262,
+      "ratio_compra_pct": 78.8,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "PECND": {
+    "OTS6D": {
+      "operaciones_compra": 16,
+      "operaciones_venta": 6,
+      "nominales_compra": 348174,
+      "nominales_venta": 175236,
+      "flujo_neto_nominal": 172938,
+      "ratio_compra_pct": 66.5,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "OZC3D": {
       "operaciones_compra": 0,
       "operaciones_venta": 1,
       "nominales_compra": 0,
-      "nominales_venta": 45567,
-      "flujo_neto_nominal": -45567,
+      "nominales_venta": 11937,
+      "flujo_neto_nominal": -11937,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
+    },
+    "OZC3O": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 2,
+      "nominales_compra": 0,
+      "nominales_venta": 26463,
+      "flujo_neto_nominal": -26463,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "PECND": {
+      "operaciones_compra": 6,
+      "operaciones_venta": 1,
+      "nominales_compra": 105000,
+      "nominales_venta": 45567,
+      "flujo_neto_nominal": 59433,
+      "ratio_compra_pct": 69.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "PFC2O": {
       "operaciones_compra": 0,
@@ -658,6 +879,16 @@
       "nominales_compra": 0,
       "nominales_venta": 10000,
       "flujo_neto_nominal": -10000,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "PLC1D": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 2,
+      "nominales_compra": 0,
+      "nominales_venta": 25000,
+      "flujo_neto_nominal": -25000,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
@@ -672,65 +903,75 @@
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "PLC3O": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 1,
-      "nominales_compra": 18172,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 8172,
-      "ratio_compra_pct": 64.5,
+    "PLC3D": {
+      "operaciones_compra": 18,
+      "operaciones_venta": 3,
+      "nominales_compra": 1157618,
+      "nominales_venta": 174994,
+      "flujo_neto_nominal": 982624,
+      "ratio_compra_pct": 86.9,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
+    },
+    "PLC3O": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 1,
+      "nominales_compra": 41172,
+      "nominales_venta": 10000,
+      "flujo_neto_nominal": 31172,
+      "ratio_compra_pct": 80.5,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "PLC4D": {
-      "operaciones_compra": 14,
-      "operaciones_venta": 19,
-      "nominales_compra": 252000,
-      "nominales_venta": 241000,
-      "flujo_neto_nominal": 11000,
-      "ratio_compra_pct": 51.1,
+      "operaciones_compra": 23,
+      "operaciones_venta": 22,
+      "nominales_compra": 385000,
+      "nominales_venta": 272000,
+      "flujo_neto_nominal": 113000,
+      "ratio_compra_pct": 58.6,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "PLC4O": {
-      "operaciones_compra": 7,
+      "operaciones_compra": 15,
       "operaciones_venta": 20,
-      "nominales_compra": 85000,
+      "nominales_compra": 211000,
       "nominales_venta": 266000,
-      "flujo_neto_nominal": -181000,
-      "ratio_compra_pct": 24.2,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": -55000,
+      "ratio_compra_pct": 44.2,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "PLC5D": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 1,
-      "nominales_compra": 32000,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 22000,
-      "ratio_compra_pct": 76.2,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 4,
+      "operaciones_venta": 3,
+      "nominales_compra": 47000,
+      "nominales_venta": 44000,
+      "flujo_neto_nominal": 3000,
+      "ratio_compra_pct": 51.6,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "PLC5O": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 7,
-      "nominales_compra": 57000,
-      "nominales_venta": 135000,
-      "flujo_neto_nominal": -78000,
-      "ratio_compra_pct": 29.7,
+      "operaciones_compra": 6,
+      "operaciones_venta": 11,
+      "nominales_compra": 112000,
+      "nominales_venta": 200000,
+      "flujo_neto_nominal": -88000,
+      "ratio_compra_pct": 35.9,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "PLC6D": {
-      "operaciones_compra": 6,
+      "operaciones_compra": 7,
       "operaciones_venta": 0,
-      "nominales_compra": 128291,
+      "nominales_compra": 141274,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 128291,
+      "flujo_neto_nominal": 141274,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "PLC6O": {
       "operaciones_compra": 1,
@@ -743,34 +984,34 @@
       "dias_con_operaciones": 1
     },
     "PLC7D": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 2,
-      "nominales_compra": 21000,
-      "nominales_venta": 28000,
-      "flujo_neto_nominal": -7000,
-      "ratio_compra_pct": 42.9,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 3,
+      "operaciones_venta": 8,
+      "nominales_compra": 51000,
+      "nominales_venta": 104000,
+      "flujo_neto_nominal": -53000,
+      "ratio_compra_pct": 32.9,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
     },
     "PLC7O": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 1,
-      "nominales_compra": 37000,
-      "nominales_venta": 12000,
-      "flujo_neto_nominal": 25000,
-      "ratio_compra_pct": 75.5,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 4,
+      "operaciones_venta": 4,
+      "nominales_compra": 47000,
+      "nominales_venta": 50000,
+      "flujo_neto_nominal": -3000,
+      "ratio_compra_pct": 48.5,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "PN35D": {
       "operaciones_compra": 5,
-      "operaciones_venta": 0,
+      "operaciones_venta": 2,
       "nominales_compra": 114424,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 114424,
-      "ratio_compra_pct": 100.0,
+      "nominales_venta": 38461,
+      "flujo_neto_nominal": 75963,
+      "ratio_compra_pct": 74.8,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "PN35O": {
       "operaciones_compra": 0,
@@ -780,6 +1021,26 @@
       "flujo_neto_nominal": -12344,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "PN37D": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
+      "nominales_compra": 0,
+      "nominales_venta": 10000,
+      "flujo_neto_nominal": -10000,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "PN37O": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 13426,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 13426,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "PN41D": {
@@ -804,13 +1065,13 @@
     },
     "PN43D": {
       "operaciones_compra": 0,
-      "operaciones_venta": 1,
+      "operaciones_venta": 3,
       "nominales_compra": 0,
-      "nominales_venta": 22000,
-      "flujo_neto_nominal": -22000,
+      "nominales_venta": 46000,
+      "flujo_neto_nominal": -46000,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "PN43O": {
       "operaciones_compra": 0,
@@ -833,14 +1094,14 @@
       "dias_con_operaciones": 1
     },
     "RC1CD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 0,
-      "nominales_compra": 118000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 118000,
-      "ratio_compra_pct": 100.0,
+      "operaciones_compra": 8,
+      "operaciones_venta": 1,
+      "nominales_compra": 138000,
+      "nominales_venta": 10000,
+      "flujo_neto_nominal": 128000,
+      "ratio_compra_pct": 93.2,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "RC1CO": {
       "operaciones_compra": 2,
@@ -853,54 +1114,54 @@
       "dias_con_operaciones": 1
     },
     "RC7CD": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 2,
       "operaciones_venta": 0,
-      "nominales_compra": 20000,
+      "nominales_compra": 31095,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 20000,
+      "flujo_neto_nominal": 31095,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "RCCRD": {
       "operaciones_compra": 0,
-      "operaciones_venta": 2,
+      "operaciones_venta": 3,
       "nominales_compra": 0,
-      "nominales_venta": 23709,
-      "flujo_neto_nominal": -23709,
+      "nominales_venta": 34215,
+      "flujo_neto_nominal": -34215,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "RCCRO": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 2,
-      "nominales_compra": 0,
-      "nominales_venta": 23709,
+      "operaciones_compra": 1,
+      "operaciones_venta": 3,
+      "nominales_compra": 10500,
+      "nominales_venta": 34209,
       "flujo_neto_nominal": -23709,
-      "ratio_compra_pct": 0.0,
+      "ratio_compra_pct": 23.5,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "RUCDD": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 1,
-      "nominales_compra": 22971,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 12971,
-      "ratio_compra_pct": 69.7,
+      "operaciones_compra": 3,
+      "operaciones_venta": 3,
+      "nominales_compra": 62971,
+      "nominales_venta": 30000,
+      "flujo_neto_nominal": 32971,
+      "ratio_compra_pct": 67.7,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "RUCDO": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 0,
-      "nominales_compra": 11435,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 11435,
-      "ratio_compra_pct": 100.0,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 2,
+      "operaciones_venta": 2,
+      "nominales_compra": 25650,
+      "nominales_venta": 48478,
+      "flujo_neto_nominal": -22828,
+      "ratio_compra_pct": 34.6,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
     },
     "SBC1O": {
       "operaciones_compra": 1,
@@ -910,6 +1171,36 @@
       "flujo_neto_nominal": 32000,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "SBC2D": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
+      "nominales_compra": 0,
+      "nominales_venta": 15307,
+      "flujo_neto_nominal": -15307,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "SBC4D": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 0,
+      "nominales_compra": 15004,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 15004,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 1
+    },
+    "T641D": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 2,
+      "nominales_compra": 0,
+      "nominales_venta": 20000,
+      "flujo_neto_nominal": -20000,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
     },
     "T641O": {
@@ -923,54 +1214,94 @@
       "dias_con_operaciones": 1
     },
     "TLCMD": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 1,
-      "nominales_compra": 21000,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 11000,
-      "ratio_compra_pct": 67.7,
+      "operaciones_compra": 5,
+      "operaciones_venta": 2,
+      "nominales_compra": 60000,
+      "nominales_venta": 20000,
+      "flujo_neto_nominal": 40000,
+      "ratio_compra_pct": 75.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TLCMO": {
-      "operaciones_compra": 1,
+      "operaciones_compra": 5,
       "operaciones_venta": 0,
-      "nominales_compra": 12000,
+      "nominales_compra": 68000,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 12000,
+      "flujo_neto_nominal": 68000,
+      "ratio_compra_pct": 100.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "TLCOD": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 0,
+      "nominales_compra": 56240,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 56240,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "TLCPD": {
-      "operaciones_compra": 11,
+      "operaciones_compra": 20,
+      "operaciones_venta": 3,
+      "nominales_compra": 316306,
+      "nominales_venta": 38262,
+      "flujo_neto_nominal": 278044,
+      "ratio_compra_pct": 89.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "TLCPO": {
+      "operaciones_compra": 24,
+      "operaciones_venta": 7,
+      "nominales_compra": 536378,
+      "nominales_venta": 100333,
+      "flujo_neto_nominal": 436045,
+      "ratio_compra_pct": 84.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "TLCQD": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
+      "nominales_compra": 0,
+      "nominales_venta": 24631,
+      "flujo_neto_nominal": -24631,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "TLCQO": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 2,
+      "nominales_compra": 0,
+      "nominales_venta": 40376,
+      "flujo_neto_nominal": -40376,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "TLCTD": {
+      "operaciones_compra": 1,
       "operaciones_venta": 0,
-      "nominales_compra": 176036,
+      "nominales_compra": 26772,
       "nominales_venta": 0,
-      "flujo_neto_nominal": 176036,
+      "flujo_neto_nominal": 26772,
       "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "TLCPO": {
-      "operaciones_compra": 11,
-      "operaciones_venta": 5,
-      "nominales_compra": 185341,
-      "nominales_venta": 68961,
-      "flujo_neto_nominal": 116380,
-      "ratio_compra_pct": 72.9,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
-    },
     "TLCTO": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 9,
-      "nominales_compra": 0,
-      "nominales_venta": 279435,
-      "flujo_neto_nominal": -279435,
-      "ratio_compra_pct": 0.0,
+      "operaciones_compra": 4,
+      "operaciones_venta": 13,
+      "nominales_compra": 93531,
+      "nominales_venta": 438215,
+      "flujo_neto_nominal": -344684,
+      "ratio_compra_pct": 17.6,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TLCUD": {
       "operaciones_compra": 6,
@@ -983,44 +1314,44 @@
       "dias_con_operaciones": 1
     },
     "TSC3D": {
-      "operaciones_compra": 17,
-      "operaciones_venta": 5,
-      "nominales_compra": 180000,
-      "nominales_venta": 71000,
-      "flujo_neto_nominal": 109000,
-      "ratio_compra_pct": 71.7,
+      "operaciones_compra": 25,
+      "operaciones_venta": 11,
+      "nominales_compra": 260000,
+      "nominales_venta": 132000,
+      "flujo_neto_nominal": 128000,
+      "ratio_compra_pct": 66.3,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TSC3O": {
-      "operaciones_compra": 4,
-      "operaciones_venta": 13,
-      "nominales_compra": 40000,
-      "nominales_venta": 160000,
-      "flujo_neto_nominal": -120000,
-      "ratio_compra_pct": 20.0,
+      "operaciones_compra": 5,
+      "operaciones_venta": 15,
+      "nominales_compra": 50000,
+      "nominales_venta": 180000,
+      "flujo_neto_nominal": -130000,
+      "ratio_compra_pct": 21.7,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TSC4D": {
-      "operaciones_compra": 3,
+      "operaciones_compra": 10,
       "operaciones_venta": 3,
-      "nominales_compra": 41000,
+      "nominales_compra": 182000,
       "nominales_venta": 33000,
-      "flujo_neto_nominal": 8000,
-      "ratio_compra_pct": 55.4,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": 149000,
+      "ratio_compra_pct": 84.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "TSC4O": {
-      "operaciones_compra": 2,
+      "operaciones_compra": 3,
       "operaciones_venta": 1,
-      "nominales_compra": 21000,
+      "nominales_compra": 36000,
       "nominales_venta": 16000,
-      "flujo_neto_nominal": 5000,
-      "ratio_compra_pct": 56.8,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": 20000,
+      "ratio_compra_pct": 69.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "TTC8D": {
       "operaciones_compra": 0,
@@ -1053,114 +1384,124 @@
       "dias_con_operaciones": 1
     },
     "TTCAD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 1,
-      "nominales_compra": 121000,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": 111000,
-      "ratio_compra_pct": 92.4,
+      "operaciones_compra": 17,
+      "operaciones_venta": 7,
+      "nominales_compra": 337000,
+      "nominales_venta": 87000,
+      "flujo_neto_nominal": 250000,
+      "ratio_compra_pct": 79.5,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TTCAO": {
-      "operaciones_compra": 7,
-      "operaciones_venta": 5,
-      "nominales_compra": 106000,
-      "nominales_venta": 187000,
-      "flujo_neto_nominal": -81000,
-      "ratio_compra_pct": 36.2,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 16,
+      "operaciones_venta": 9,
+      "nominales_compra": 260000,
+      "nominales_venta": 253000,
+      "flujo_neto_nominal": 7000,
+      "ratio_compra_pct": 50.7,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "TTCBD": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 2,
-      "nominales_compra": 134248,
-      "nominales_venta": 26869,
-      "flujo_neto_nominal": 107379,
-      "ratio_compra_pct": 83.3,
+      "operaciones_compra": 7,
+      "operaciones_venta": 4,
+      "nominales_compra": 155008,
+      "nominales_venta": 58767,
+      "flujo_neto_nominal": 96241,
+      "ratio_compra_pct": 72.5,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "TTCBO": {
+      "operaciones_compra": 5,
+      "operaciones_venta": 1,
+      "nominales_compra": 101922,
+      "nominales_venta": 16000,
+      "flujo_neto_nominal": 85922,
+      "ratio_compra_pct": 86.4,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "TTCDD": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 4,
-      "nominales_compra": 39000,
-      "nominales_venta": 55000,
-      "flujo_neto_nominal": -16000,
-      "ratio_compra_pct": 41.5,
+      "operaciones_compra": 8,
+      "operaciones_venta": 9,
+      "nominales_compra": 128000,
+      "nominales_venta": 157000,
+      "flujo_neto_nominal": -29000,
+      "ratio_compra_pct": 44.9,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "TTCDO": {
-      "operaciones_compra": 5,
-      "operaciones_venta": 14,
-      "nominales_compra": 102000,
-      "nominales_venta": 229000,
-      "flujo_neto_nominal": -127000,
-      "ratio_compra_pct": 30.8,
+      "operaciones_compra": 8,
+      "operaciones_venta": 18,
+      "nominales_compra": 168000,
+      "nominales_venta": 293000,
+      "flujo_neto_nominal": -125000,
+      "ratio_compra_pct": 36.4,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "VBC1D": {
       "operaciones_compra": 0,
-      "operaciones_venta": 0,
+      "operaciones_venta": 8,
       "nominales_compra": 0,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 0,
-      "ratio_compra_pct": null,
-      "tendencia": null,
-      "dias_con_operaciones": 1
-    },
-    "VBC1O": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 1,
-      "nominales_compra": 0,
-      "nominales_venta": 27000,
-      "flujo_neto_nominal": -27000,
+      "nominales_venta": 419000,
+      "flujo_neto_nominal": -419000,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
+    },
+    "VBC1O": {
+      "operaciones_compra": 2,
+      "operaciones_venta": 2,
+      "nominales_compra": 20000,
+      "nominales_venta": 37000,
+      "flujo_neto_nominal": -17000,
+      "ratio_compra_pct": 35.1,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
     },
     "VSCRD": {
       "operaciones_compra": 2,
-      "operaciones_venta": 0,
+      "operaciones_venta": 3,
       "nominales_compra": 24527,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 24527,
-      "ratio_compra_pct": 100.0,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "nominales_venta": 34000,
+      "flujo_neto_nominal": -9473,
+      "ratio_compra_pct": 41.9,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "VSCRO": {
       "operaciones_compra": 0,
-      "operaciones_venta": 3,
+      "operaciones_venta": 9,
       "nominales_compra": 0,
-      "nominales_venta": 36077,
-      "flujo_neto_nominal": -36077,
+      "nominales_venta": 135198,
+      "flujo_neto_nominal": -135198,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "VSCTD": {
-      "operaciones_compra": 5,
-      "operaciones_venta": 5,
-      "nominales_compra": 87000,
-      "nominales_venta": 57000,
-      "flujo_neto_nominal": 30000,
-      "ratio_compra_pct": 60.4,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 12,
+      "operaciones_venta": 9,
+      "nominales_compra": 166000,
+      "nominales_venta": 116000,
+      "flujo_neto_nominal": 50000,
+      "ratio_compra_pct": 58.9,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "VSCTO": {
       "operaciones_compra": 3,
-      "operaciones_venta": 2,
+      "operaciones_venta": 5,
       "nominales_compra": 40000,
-      "nominales_venta": 20000,
-      "flujo_neto_nominal": 20000,
-      "ratio_compra_pct": 66.7,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "nominales_venta": 50000,
+      "flujo_neto_nominal": -10000,
+      "ratio_compra_pct": 44.4,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "VSCUO": {
       "operaciones_compra": 1,
@@ -1173,81 +1514,111 @@
       "dias_con_operaciones": 1
     },
     "VSCVD": {
-      "operaciones_compra": 10,
-      "operaciones_venta": 12,
-      "nominales_compra": 236000,
-      "nominales_venta": 196000,
-      "flujo_neto_nominal": 40000,
-      "ratio_compra_pct": 54.6,
+      "operaciones_compra": 25,
+      "operaciones_venta": 24,
+      "nominales_compra": 545000,
+      "nominales_venta": 713000,
+      "flujo_neto_nominal": -168000,
+      "ratio_compra_pct": 43.3,
       "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "VSCVO": {
-      "operaciones_compra": 16,
-      "operaciones_venta": 13,
-      "nominales_compra": 356000,
-      "nominales_venta": 217000,
-      "flujo_neto_nominal": 139000,
-      "ratio_compra_pct": 62.1,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 22,
+      "operaciones_venta": 17,
+      "nominales_compra": 480000,
+      "nominales_venta": 334000,
+      "flujo_neto_nominal": 146000,
+      "ratio_compra_pct": 59.0,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "VSCXD": {
-      "operaciones_compra": 17,
-      "operaciones_venta": 1,
-      "nominales_compra": 267000,
-      "nominales_venta": 12000,
-      "flujo_neto_nominal": 255000,
-      "ratio_compra_pct": 95.7,
+      "operaciones_compra": 31,
+      "operaciones_venta": 7,
+      "nominales_compra": 443000,
+      "nominales_venta": 84000,
+      "flujo_neto_nominal": 359000,
+      "ratio_compra_pct": 84.1,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "VSCXO": {
-      "operaciones_compra": 12,
-      "operaciones_venta": 16,
-      "nominales_compra": 167000,
-      "nominales_venta": 575000,
-      "flujo_neto_nominal": -408000,
-      "ratio_compra_pct": 22.5,
+      "operaciones_compra": 29,
+      "operaciones_venta": 25,
+      "nominales_compra": 402000,
+      "nominales_venta": 872000,
+      "flujo_neto_nominal": -470000,
+      "ratio_compra_pct": 31.6,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "XMC1D": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 2,
-      "nominales_compra": 33870,
-      "nominales_venta": 44000,
-      "flujo_neto_nominal": -10130,
-      "ratio_compra_pct": 43.5,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 5,
+      "operaciones_venta": 5,
+      "nominales_compra": 133870,
+      "nominales_venta": 83235,
+      "flujo_neto_nominal": 50635,
+      "ratio_compra_pct": 61.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "XMC1O": {
-      "operaciones_compra": 0,
+      "operaciones_compra": 1,
+      "operaciones_venta": 6,
+      "nominales_compra": 15000,
+      "nominales_venta": 81882,
+      "flujo_neto_nominal": -66882,
+      "ratio_compra_pct": 15.5,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 2
+    },
+    "YFCJD": {
+      "operaciones_compra": 3,
       "operaciones_venta": 4,
+      "nominales_compra": 56000,
+      "nominales_venta": 45000,
+      "flujo_neto_nominal": 11000,
+      "ratio_compra_pct": 55.4,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
+    },
+    "YFCJO": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 3,
+      "nominales_compra": 82000,
+      "nominales_venta": 30000,
+      "flujo_neto_nominal": 52000,
+      "ratio_compra_pct": 73.2,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "YFCLD": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 1,
       "nominales_compra": 0,
-      "nominales_venta": 49000,
-      "flujo_neto_nominal": -49000,
+      "nominales_venta": 11860,
+      "flujo_neto_nominal": -11860,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
     },
-    "YFCJD": {
-      "operaciones_compra": 3,
-      "operaciones_venta": 0,
-      "nominales_compra": 56000,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 56000,
-      "ratio_compra_pct": 100.0,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
-    },
-    "YFCJO": {
+    "YFCLO": {
       "operaciones_compra": 0,
       "operaciones_venta": 1,
       "nominales_compra": 0,
-      "nominales_venta": 10000,
-      "flujo_neto_nominal": -10000,
+      "nominales_venta": 11860,
+      "flujo_neto_nominal": -11860,
+      "ratio_compra_pct": 0.0,
+      "tendencia": "DISTRIBUCION",
+      "dias_con_operaciones": 1
+    },
+    "YFCMD": {
+      "operaciones_compra": 0,
+      "operaciones_venta": 7,
+      "nominales_compra": 0,
+      "nominales_venta": 2374000,
+      "flujo_neto_nominal": -2374000,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
       "dias_con_operaciones": 1
@@ -1283,34 +1654,34 @@
       "dias_con_operaciones": 1
     },
     "YM34D": {
-      "operaciones_compra": 4,
-      "operaciones_venta": 6,
-      "nominales_compra": 57378,
-      "nominales_venta": 157789,
-      "flujo_neto_nominal": -100411,
-      "ratio_compra_pct": 26.7,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 10,
+      "operaciones_venta": 7,
+      "nominales_compra": 154080,
+      "nominales_venta": 169441,
+      "flujo_neto_nominal": -15361,
+      "ratio_compra_pct": 47.6,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "YM34O": {
-      "operaciones_compra": 6,
-      "operaciones_venta": 1,
-      "nominales_compra": 129404,
-      "nominales_venta": 11872,
-      "flujo_neto_nominal": 117532,
-      "ratio_compra_pct": 91.6,
+      "operaciones_compra": 12,
+      "operaciones_venta": 9,
+      "nominales_compra": 286995,
+      "nominales_venta": 119533,
+      "flujo_neto_nominal": 167462,
+      "ratio_compra_pct": 70.6,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YM38D": {
-      "operaciones_compra": 7,
-      "operaciones_venta": 6,
-      "nominales_compra": 187402,
-      "nominales_venta": 146360,
-      "flujo_neto_nominal": 41042,
-      "ratio_compra_pct": 56.1,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 9,
+      "operaciones_venta": 7,
+      "nominales_compra": 334431,
+      "nominales_venta": 157228,
+      "flujo_neto_nominal": 177203,
+      "ratio_compra_pct": 68.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "YM38O": {
       "operaciones_compra": 0,
@@ -1324,43 +1695,43 @@
     },
     "YM39D": {
       "operaciones_compra": 0,
-      "operaciones_venta": 1,
+      "operaciones_venta": 2,
       "nominales_compra": 0,
-      "nominales_venta": 12164,
-      "flujo_neto_nominal": -12164,
+      "nominales_venta": 25454,
+      "flujo_neto_nominal": -25454,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YM39O": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 3,
-      "nominales_compra": 0,
-      "nominales_venta": 36518,
-      "flujo_neto_nominal": -36518,
-      "ratio_compra_pct": 0.0,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 3,
+      "operaciones_venta": 4,
+      "nominales_compra": 44131,
+      "nominales_venta": 47518,
+      "flujo_neto_nominal": -3387,
+      "ratio_compra_pct": 48.2,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "YM40D": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 0,
-      "nominales_compra": 14901,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 14901,
-      "ratio_compra_pct": 100.0,
+      "operaciones_compra": 2,
+      "operaciones_venta": 1,
+      "nominales_compra": 43930,
+      "nominales_venta": 14418,
+      "flujo_neto_nominal": 29512,
+      "ratio_compra_pct": 75.3,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YM41D": {
       "operaciones_compra": 0,
-      "operaciones_venta": 2,
+      "operaciones_venta": 3,
       "nominales_compra": 0,
-      "nominales_venta": 30250,
-      "flujo_neto_nominal": -30250,
+      "nominales_venta": 40250,
+      "flujo_neto_nominal": -40250,
       "ratio_compra_pct": 0.0,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YM41O": {
       "operaciones_compra": 4,
@@ -1373,92 +1744,132 @@
       "dias_con_operaciones": 1
     },
     "YM42D": {
-      "operaciones_compra": 16,
-      "operaciones_venta": 4,
-      "nominales_compra": 277801,
-      "nominales_venta": 41594,
-      "flujo_neto_nominal": 236207,
-      "ratio_compra_pct": 87.0,
-      "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 35,
+      "operaciones_venta": 9,
+      "nominales_compra": 762562,
+      "nominales_venta": 646156,
+      "flujo_neto_nominal": 116406,
+      "ratio_compra_pct": 54.1,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     },
     "YM42O": {
-      "operaciones_compra": 9,
+      "operaciones_compra": 15,
       "operaciones_venta": 5,
-      "nominales_compra": 209982,
+      "nominales_compra": 284570,
       "nominales_venta": 61134,
-      "flujo_neto_nominal": 148848,
-      "ratio_compra_pct": 77.5,
+      "flujo_neto_nominal": 223436,
+      "ratio_compra_pct": 82.3,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YM44D": {
-      "operaciones_compra": 10,
+      "operaciones_compra": 15,
       "operaciones_venta": 4,
-      "nominales_compra": 207603,
+      "nominales_compra": 347042,
       "nominales_venta": 203828,
-      "flujo_neto_nominal": 3775,
-      "ratio_compra_pct": 50.5,
-      "tendencia": "NEUTRO",
-      "dias_con_operaciones": 1
+      "flujo_neto_nominal": 143214,
+      "ratio_compra_pct": 63.0,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
     },
     "YM44O": {
-      "operaciones_compra": 7,
-      "operaciones_venta": 2,
-      "nominales_compra": 171313,
-      "nominales_venta": 28000,
-      "flujo_neto_nominal": 143313,
+      "operaciones_compra": 11,
+      "operaciones_venta": 4,
+      "nominales_compra": 238604,
+      "nominales_venta": 154200,
+      "flujo_neto_nominal": 84404,
+      "ratio_compra_pct": 60.7,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "YMCID": {
+      "operaciones_compra": 3,
+      "operaciones_venta": 1,
+      "nominales_compra": 64657,
+      "nominales_venta": 10511,
+      "flujo_neto_nominal": 54146,
       "ratio_compra_pct": 86.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
     "YMCIO": {
-      "operaciones_compra": 2,
-      "operaciones_venta": 0,
-      "nominales_compra": 21560,
-      "nominales_venta": 0,
-      "flujo_neto_nominal": 21560,
-      "ratio_compra_pct": 100.0,
+      "operaciones_compra": 5,
+      "operaciones_venta": 2,
+      "nominales_compra": 65208,
+      "nominales_venta": 32190,
+      "flujo_neto_nominal": 33018,
+      "ratio_compra_pct": 67.0,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YMCJD": {
       "operaciones_compra": 5,
-      "operaciones_venta": 2,
+      "operaciones_venta": 3,
       "nominales_compra": 87634,
-      "nominales_venta": 30011,
-      "flujo_neto_nominal": 57623,
-      "ratio_compra_pct": 74.5,
+      "nominales_venta": 42408,
+      "flujo_neto_nominal": 45226,
+      "ratio_compra_pct": 67.4,
       "tendencia": "ACUMULACION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YMCJO": {
-      "operaciones_compra": 1,
-      "operaciones_venta": 7,
-      "nominales_compra": 42460,
-      "nominales_venta": 163424,
-      "flujo_neto_nominal": -120964,
-      "ratio_compra_pct": 20.6,
+      "operaciones_compra": 2,
+      "operaciones_venta": 9,
+      "nominales_compra": 61109,
+      "nominales_venta": 203327,
+      "flujo_neto_nominal": -142218,
+      "ratio_compra_pct": 23.1,
       "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "dias_con_operaciones": 2
     },
     "YMCXD": {
       "operaciones_compra": 7,
-      "operaciones_venta": 4,
+      "operaciones_venta": 9,
       "nominales_compra": 153052,
-      "nominales_venta": 61742,
-      "flujo_neto_nominal": 91310,
-      "ratio_compra_pct": 71.3,
+      "nominales_venta": 136627,
+      "flujo_neto_nominal": 16425,
+      "ratio_compra_pct": 52.8,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
+    },
+    "YMCXO": {
+      "operaciones_compra": 17,
+      "operaciones_venta": 5,
+      "nominales_compra": 364097,
+      "nominales_venta": 112995,
+      "flujo_neto_nominal": 251102,
+      "ratio_compra_pct": 76.3,
+      "tendencia": "ACUMULACION",
+      "dias_con_operaciones": 2
+    },
+    "YMCYD": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 2,
+      "nominales_compra": 35000,
+      "nominales_venta": 20000,
+      "flujo_neto_nominal": 15000,
+      "ratio_compra_pct": 63.6,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
-    "YMCXO": {
-      "operaciones_compra": 11,
-      "operaciones_venta": 3,
-      "nominales_compra": 239137,
-      "nominales_venta": 91828,
-      "flujo_neto_nominal": 147309,
-      "ratio_compra_pct": 72.3,
+    "YMCZD": {
+      "operaciones_compra": 1,
+      "operaciones_venta": 1,
+      "nominales_compra": 11156,
+      "nominales_venta": 11238,
+      "flujo_neto_nominal": -82,
+      "ratio_compra_pct": 49.8,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 1
+    },
+    "YMCZO": {
+      "operaciones_compra": 2,
+      "operaciones_venta": 0,
+      "nominales_compra": 22394,
+      "nominales_venta": 0,
+      "flujo_neto_nominal": 22394,
+      "ratio_compra_pct": 100.0,
       "tendencia": "ACUMULACION",
       "dias_con_operaciones": 1
     },
@@ -1483,14 +1894,14 @@
       "dias_con_operaciones": 1
     },
     "ZZC1D": {
-      "operaciones_compra": 0,
-      "operaciones_venta": 1,
-      "nominales_compra": 0,
-      "nominales_venta": 20370,
-      "flujo_neto_nominal": -20370,
-      "ratio_compra_pct": 0.0,
-      "tendencia": "DISTRIBUCION",
-      "dias_con_operaciones": 1
+      "operaciones_compra": 2,
+      "operaciones_venta": 2,
+      "nominales_compra": 86643,
+      "nominales_venta": 69220,
+      "flujo_neto_nominal": 17423,
+      "ratio_compra_pct": 55.6,
+      "tendencia": "NEUTRO",
+      "dias_con_operaciones": 2
     }
   }
 }
