@@ -1,0 +1,5315 @@
+{
+  "fecha": "2026-12-30",
+  "piso_nominal_crudo": 10000,
+  "total_operaciones": 634,
+  "tickers": {
+    "AERDD": [
+      {
+        "fecha_hora": "2026-12-30T10:41:06.883-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:07:56.751-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.75,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:12:52.963-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.2,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:08:56.541-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.5,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:36:46.232-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "AERDO": [
+      {
+        "fecha_hora": "2026-12-30T11:07:58.218-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 170090.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      }
+    ],
+    "ARC1O": [
+      {
+        "fecha_hora": "2026-12-30T11:55:21.855-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175830.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "BACGD": [
+      {
+        "fecha_hora": "2026-12-30T13:44:36.082-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 19000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:39:28.354-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.35,
+        "nominales": 17000,
+        "lado": "VENTA"
+      }
+    ],
+    "BACGO": [
+      {
+        "fecha_hora": "2026-12-30T11:51:21.036-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173090.0,
+        "nominales": 22000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:44:36.099-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172500.0,
+        "nominales": 19000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:48:28.287-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173060.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "BACHD": [
+      {
+        "fecha_hora": "2026-12-30T11:52:54.335-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "BACHO": [
+      {
+        "fecha_hora": "2026-12-30T14:48:03.507-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 177920.0,
+        "nominales": 17000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:52:54.294-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 177180.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "CP36O": [
+      {
+        "fecha_hora": "2026-12-30T12:16:19.542-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 168410.0,
+        "nominales": 20504,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:54:53.155-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "CP38D": [
+      {
+        "fecha_hora": "2026-12-30T13:52:49.062-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.8,
+        "nominales": 18000,
+        "lado": "COMPRA"
+      }
+    ],
+    "CP38O": [
+      {
+        "fecha_hora": "2026-12-30T15:13:05.643-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 170060.0,
+        "nominales": 21700,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:57:10.116-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 171000.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:41:10.77-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 170000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "CS53D": [
+      {
+        "fecha_hora": "2026-12-30T13:58:47.853-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 26816,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:20:23.454-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 21089,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:17:17.159-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:21:05.069-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:13:23.676-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.2,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "CS53O": [
+      {
+        "fecha_hora": "2026-12-30T11:20:23.381-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166030.0,
+        "nominales": 23989,
+        "lado": "COMPRA"
+      }
+    ],
+    "DNC5O": [
+      {
+        "fecha_hora": "2026-12-30T15:30:37.292-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 176000.0,
+        "nominales": 10984,
+        "lado": "VENTA"
+      }
+    ],
+    "DNC7D": [
+      {
+        "fecha_hora": "2026-12-30T11:51:45.86-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.0,
+        "nominales": 30300,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:20:42.955-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "DNC7O": [
+      {
+        "fecha_hora": "2026-12-30T16:03:34.972-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 160100.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "DNCAD": [
+      {
+        "fecha_hora": "2026-12-30T10:48:43.513-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 87.94,
+        "nominales": 10900,
+        "lado": "VENTA"
+      }
+    ],
+    "DNCBD": [
+      {
+        "fecha_hora": "2026-12-30T12:06:03.489-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 86.3,
+        "nominales": 14042,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:25.311-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 86.6,
+        "nominales": 10368,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:30:13.232-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 88.85,
+        "nominales": 10123,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:22:19.481-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 86.6,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "DNCBO": [
+      {
+        "fecha_hora": "2026-12-30T12:06:03.508-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 143000.0,
+        "nominales": 14042,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:53:29.306-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 147000.0,
+        "nominales": 10956,
+        "lado": "COMPRA"
+      }
+    ],
+    "EAC4D": [
+      {
+        "fecha_hora": "2026-12-30T15:17:14.487-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 92.74,
+        "nominales": 13012,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:17:14.487-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 92.75,
+        "nominales": 12646,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:59:15.785-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 92.69,
+        "nominales": 10681,
+        "lado": "VENTA"
+      }
+    ],
+    "EAC4O": [
+      {
+        "fecha_hora": "2026-12-30T15:17:14.504-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 153600.0,
+        "nominales": 13012,
+        "lado": "COMPRA"
+      }
+    ],
+    "HJCID": [
+      {
+        "fecha_hora": "2026-12-30T13:12:03.392-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.5,
+        "nominales": 13971,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:38:23.336-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.65,
+        "nominales": 13000,
+        "lado": "VENTA"
+      }
+    ],
+    "HJCIO": [
+      {
+        "fecha_hora": "2026-12-30T15:54:41.895-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 170090.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "IRCFO": [
+      {
+        "fecha_hora": "2026-12-30T15:24:35.825-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 81400.0,
+        "nominales": 30000,
+        "lado": "VENTA"
+      }
+    ],
+    "IRCPO": [
+      {
+        "fecha_hora": "2026-12-30T12:08:31.568-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174910.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:26:47.269-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 176350.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "LOC5O": [
+      {
+        "fecha_hora": "2026-12-30T15:48:44.13-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175200.0,
+        "nominales": 99550,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:48:44.137-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175200.0,
+        "nominales": 80450,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:38:26.311-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175000.0,
+        "nominales": 45400,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:15:57.181-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175010.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "LOC6D": [
+      {
+        "fecha_hora": "2026-12-30T15:49:58.735-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 103.25,
+        "nominales": 11416,
+        "lado": "COMPRA"
+      }
+    ],
+    "LQC1D": [
+      {
+        "fecha_hora": "2026-12-30T14:07:52.773-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.97,
+        "nominales": 13000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:05:23.492-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.97,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:37:08.9-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.92,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "LQC1O": [
+      {
+        "fecha_hora": "2026-12-30T12:38:57.514-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 161900.0,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:05:23.469-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 162120.0,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MCC2D": [
+      {
+        "fecha_hora": "2026-12-30T15:47:34.054-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 14712,
+        "lado": "VENTA"
+      }
+    ],
+    "MGCMD": [
+      {
+        "fecha_hora": "2026-12-30T13:00:09.916-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.5,
+        "nominales": 17000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:46:55.563-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 109.4,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:13:32.457-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:25:19.428-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.05,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:25:31.888-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:26:12.94-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:26:28.651-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:44:15.267-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:44:33.5-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.5,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:45:01.58-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.5,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:12:41.198-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.2,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:38:25.637-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 112.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:57:35.386-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 112.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:17:48.961-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:21:20.405-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:31:49.467-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCMO": [
+      {
+        "fecha_hora": "2026-12-30T10:47:06.907-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 180630.0,
+        "nominales": 77000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:47:06.907-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 180630.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:38:25.482-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 184290.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:21:20.462-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 184500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "MGCOD": [
+      {
+        "fecha_hora": "2026-12-30T13:25:21.702-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 40000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:17:43.441-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:15:49.294-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:16:00.527-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:41:48.479-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.5,
+        "nominales": 15000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:09:05.771-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:13:59.369-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:50:43.08-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.65,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:14:39.899-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:15.003-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:15.86-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:16.88-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:45:23.169-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:49:10.607-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.9,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:07:57.211-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.8,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:15:15.526-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:26:02.089-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:41.696-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:53:28.42-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.1,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:11:57.414-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:19.776-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:36:35.775-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:41:50.253-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.5,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:42:43.868-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:56:50.957-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCOO": [
+      {
+        "fecha_hora": "2026-12-30T13:25:24.014-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173500.0,
+        "nominales": 40000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:48:52.757-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172500.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:18.536-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173000.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:32:00.359-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174280.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:14.985-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174260.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:15.897-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:17.11-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:45:23.93-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174500.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:22:26.923-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:11:57.432-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173540.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCQD": [
+      {
+        "fecha_hora": "2026-12-30T15:07:21.246-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 109.45,
+        "nominales": 75000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCRD": [
+      {
+        "fecha_hora": "2026-12-30T14:23:40.592-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.85,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:34.174-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.35,
+        "nominales": 24000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:23.087-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 24000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:23:40.592-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.85,
+        "nominales": 24000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:09-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:28:23.493-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.95,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:26:39.736-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.0,
+        "nominales": 15000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:28:03.946-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.0,
+        "nominales": 15000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:37:32.254-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 99.36,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:30:05.3-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:46:03.269-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:54:10.095-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.4,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:54:10.098-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.35,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:54:10.097-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:51:00.237-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.05,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:57:52.998-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.15,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:58:28.785-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.15,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:15:49.028-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.1,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:06.148-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:16.046-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.5,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:16.039-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.55,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:46.364-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:52.292-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:52.356-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 100.75,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:53.924-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:25:18.578-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:28:35.433-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:30:12.076-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:30:34.418-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:38:49.651-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.1,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:48:10.618-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:48:16.159-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:49:09.777-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.1,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:50:36.451-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:01:17.728-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 100.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:20:23.942-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:17.08-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.35,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:34.173-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.35,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:23.113-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:23.973-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:25.15-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:36.514-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:37:32.734-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:38:42.784-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:39:00.126-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:17:20.581-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.75,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:22:34.131-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:30:14.365-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:42:25.306-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:04.615-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:36.129-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.45,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:23.872-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.45,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:28:14.72-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:28:25.359-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:37:25.192-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.15,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:39:18.279-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.55,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:29:04.927-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:38:15.859-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.3,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T17:00:23.24-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCRO": [
+      {
+        "fecha_hora": "2026-12-30T13:35:23.071-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 40000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:24.272-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 40000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:24:23.098-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:51:37.667-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165000.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:34.193-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 24000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:23.071-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 24000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:23:40.608-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165000.0,
+        "nominales": 24000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:24:03.11-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:42:35.476-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166200.0,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:28:23.477-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167490.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:26:39.572-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164880.0,
+        "nominales": 16000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:37:32.235-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 163120.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:19.387-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 165300.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:50:44.802-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167500.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:48:46.872-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:51:49.49-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167470.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:24:18.655-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167760.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:52:44.866-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167780.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:06.147-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167010.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:06.296-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:08.329-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166500.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:52:38.369-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166440.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:54:24.178-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 166960.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:51.247-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 166960.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:23:49.658-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:29:16.581-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165700.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:23.072-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:24.001-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:35:25.099-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165230.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:38:30.59-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 163120.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:33.37-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165220.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:34.887-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165220.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:18:04.721-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:30:21.868-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166000.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:42:25.288-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166170.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:08.101-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166200.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:14.764-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166200.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:23.894-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166200.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:13:55.7-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 165300.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:21:34.727-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167330.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:28:25.598-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167490.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:15:32.243-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 164460.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:23:34.386-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 164460.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:38:15.836-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168260.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:40:41.77-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168410.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:47:36.045-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 164460.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T17:00:17.23-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168430.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCTD": [
+      {
+        "fecha_hora": "2026-12-30T13:45:39.41-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.65,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:06:01.802-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 100.75,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MGCTO": [
+      {
+        "fecha_hora": "2026-12-30T14:44:45.991-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166840.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:06:01.779-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 166520.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:45:39.374-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166250.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:46.176-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166480.0,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:06:01.781-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 166520.0,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:45.344-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166530.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:37:21.048-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166880.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      }
+    ],
+    "MIC6O": [
+      {
+        "fecha_hora": "2026-12-30T13:06:39.916-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 162800.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:08:13.501-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 162800.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "NPCDD": [
+      {
+        "fecha_hora": "2026-12-30T15:09:06.462-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 113274,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:40:01.677-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.9,
+        "nominales": 49788,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:40:58.171-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 49315,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:40:50.811-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 48715,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:02:58.737-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 47000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:16:35.903-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 45504,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:03:00.292-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 43223,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:02:05.248-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 29523,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:04:55.696-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 26829,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:08:30.598-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:23.805-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:23.829-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:54.476-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:32:13.477-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:32:13.466-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 19315,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:04:18.863-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.25,
+        "nominales": 18604,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:23.797-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 18544,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:22:06.664-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 18310,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:04:55.694-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 17633,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:04:42.262-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.25,
+        "nominales": 17560,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:06:15.641-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.25,
+        "nominales": 17560,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:08:06.728-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.25,
+        "nominales": 17560,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:09:06.461-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 16726,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:30:06.179-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 16200,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:59:30.572-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 16161,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:09:22.215-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:39:27.337-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 14315,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:32:47.708-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.44,
+        "nominales": 14088,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:02:33.237-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 13636,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:49:45.488-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 12800,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:04:30.895-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.84,
+        "nominales": 12536,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:02:32.201-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 12430,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:23.813-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 10771,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:54.472-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 10685,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:03:56.116-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.37,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:54.493-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:32:13.488-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:52:10.631-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.9,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:32:50.82-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.1,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:06:37.829-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:08:44.426-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:09:35.05-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:09:35.068-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:09:35.092-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 96.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:21:11.529-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:35:57.88-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 97.4,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "NPCDO": [
+      {
+        "fecha_hora": "2026-12-30T15:02:32.219-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 160900.0,
+        "nominales": 12143,
+        "lado": "VENTA"
+      }
+    ],
+    "NPCED": [
+      {
+        "fecha_hora": "2026-12-30T13:28:00.888-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 98.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:45:56.573-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 98.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "OLC6D": [
+      {
+        "fecha_hora": "2026-12-30T12:13:26.943-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.2,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:13:26.944-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.2,
+        "nominales": 14490,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:55:33.869-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.2,
+        "nominales": 11080,
+        "lado": "COMPRA"
+      }
+    ],
+    "OLC7D": [
+      {
+        "fecha_hora": "2026-12-30T15:34:31.667-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 60000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:04:24.853-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 50000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:32:54.145-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.85,
+        "nominales": 25000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:54:47.234-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 12780,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:31:16.641-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.45,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:10:22.178-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 103.3,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:34:05.331-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "OT42D": [
+      {
+        "fecha_hora": "2026-12-30T11:59:44.353-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.7,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "OT42O": [
+      {
+        "fecha_hora": "2026-12-30T11:59:41.535-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 171900.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PECNO": [
+      {
+        "fecha_hora": "2026-12-30T12:32:45.956-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 69000.0,
+        "nominales": 242169,
+        "lado": "COMPRA"
+      }
+    ],
+    "PFC2O": [
+      {
+        "fecha_hora": "2026-12-30T15:05:56.254-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174500.0,
+        "nominales": 50000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:07:20.771-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174500.0,
+        "nominales": 12173,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC2O": [
+      {
+        "fecha_hora": "2026-12-30T14:06:14.892-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171680.0,
+        "nominales": 91016,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:38:21.178-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171300.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      }
+    ],
+    "PLC3D": [
+      {
+        "fecha_hora": "2026-12-30T14:06:26.304-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.85,
+        "nominales": 11278,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:38:37.207-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:39:20.024-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC4D": [
+      {
+        "fecha_hora": "2026-12-30T12:15:02.24-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.5,
+        "nominales": 17000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:39:45.957-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.3,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC4O": [
+      {
+        "fecha_hora": "2026-12-30T16:39:45.951-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 177880.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC5D": [
+      {
+        "fecha_hora": "2026-12-30T14:56:30.35-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.0,
+        "nominales": 50000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:56:30.352-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.0,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC6D": [
+      {
+        "fecha_hora": "2026-12-30T11:30:00.193-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.8,
+        "nominales": 14000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PLC7D": [
+      {
+        "fecha_hora": "2026-12-30T16:51:20.03-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.25,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:14:55.279-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.5,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:51:03.57-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.25,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:00:53.237-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 102.25,
+        "nominales": 14000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:53:38.274-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 14000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:09:58.083-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:45:38.718-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:50:50.82-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "PLC7O": [
+      {
+        "fecha_hora": "2026-12-30T10:56:17.918-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167270.0,
+        "nominales": 21000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:56:30.258-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167270.0,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:57:21.442-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167270.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:03:30.915-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 169100.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PN35D": [
+      {
+        "fecha_hora": "2026-12-30T14:07:54.61-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 12549,
+        "lado": "COMPRA"
+      }
+    ],
+    "PN35O": [
+      {
+        "fecha_hora": "2026-12-30T14:17:34.062-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 172460.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:37:46.384-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172100.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PN37D": [
+      {
+        "fecha_hora": "2026-12-30T12:42:03.381-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.6,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "PN38D": [
+      {
+        "fecha_hora": "2026-12-30T12:46:14.392-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:34:21.332-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.85,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "PN41D": [
+      {
+        "fecha_hora": "2026-12-30T12:56:28.727-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 18390,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:28.725-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "PN42D": [
+      {
+        "fecha_hora": "2026-12-30T12:46:42.955-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.4,
+        "nominales": 12500,
+        "lado": "COMPRA"
+      }
+    ],
+    "PN43D": [
+      {
+        "fecha_hora": "2026-12-30T11:57:41.732-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.75,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:57:58.416-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.75,
+        "nominales": 27000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:58:42.614-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.75,
+        "nominales": 22000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:02:25.828-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.7,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:03.524-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.75,
+        "nominales": 19000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:00:55.716-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.8,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:02:41.627-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.7,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PNXCD": [
+      {
+        "fecha_hora": "2026-12-30T15:11:21.914-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.75,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      }
+    ],
+    "PNXCO": [
+      {
+        "fecha_hora": "2026-12-30T15:24:58.161-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 181770.0,
+        "nominales": 16000,
+        "lado": "VENTA"
+      }
+    ],
+    "PQCSD": [
+      {
+        "fecha_hora": "2026-12-30T12:25:23.98-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 98.9,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:25:23.982-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 98.9,
+        "nominales": 14999,
+        "lado": "COMPRA"
+      }
+    ],
+    "RUCEO": [
+      {
+        "fecha_hora": "2026-12-30T12:15:03.961-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168000.0,
+        "nominales": 23700,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:04:58.713-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168400.0,
+        "nominales": 23700,
+        "lado": "COMPRA"
+      }
+    ],
+    "SBC1O": [
+      {
+        "fecha_hora": "2026-12-30T17:00:27.236-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 74340.0,
+        "nominales": 12775,
+        "lado": "COMPRA"
+      }
+    ],
+    "TLCMD": [
+      {
+        "fecha_hora": "2026-12-30T14:57:31.427-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 112.7,
+        "nominales": 28000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:57:45.512-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 112.7,
+        "nominales": 21000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:44:07.158-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 112.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TLCMO": [
+      {
+        "fecha_hora": "2026-12-30T13:44:07.151-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 186440.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TLCOO": [
+      {
+        "fecha_hora": "2026-12-30T15:04:11.534-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168960.0,
+        "nominales": 25000,
+        "lado": "VENTA"
+      }
+    ],
+    "TLCPD": [
+      {
+        "fecha_hora": "2026-12-30T12:11:01.645-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.1,
+        "nominales": 27920,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:59:47.764-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.4,
+        "nominales": 24000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:11:15.36-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.15,
+        "nominales": 23000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:01.047-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.25,
+        "nominales": 18076,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:11:30.358-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.15,
+        "nominales": 17001,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:26:13.248-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.35,
+        "nominales": 15999,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:29:30.687-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 107.35,
+        "nominales": 11298,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:21:20.624-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.4,
+        "nominales": 10381,
+        "lado": "VENTA"
+      }
+    ],
+    "TLCPO": [
+      {
+        "fecha_hora": "2026-12-30T12:29:30.622-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 177010.0,
+        "nominales": 11298,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:26:23.281-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 176540.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:21:20.522-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 177490.0,
+        "nominales": 10381,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:47:38.026-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 177800.0,
+        "nominales": 10100,
+        "lado": "VENTA"
+      }
+    ],
+    "TLCQD": [
+      {
+        "fecha_hora": "2026-12-30T14:41:00.322-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 56092,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:58:53.145-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 30000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:43:13.574-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 21101,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:44:31.615-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.3,
+        "nominales": 14632,
+        "lado": "VENTA"
+      }
+    ],
+    "TLCTD": [
+      {
+        "fecha_hora": "2026-12-30T11:06:31.881-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 103.85,
+        "nominales": 20977,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:24:53.415-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 103.85,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:14:50.964-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 103.9,
+        "nominales": 11679,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:37:05.982-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.6,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:37:52.074-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.6,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:51:18.441-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:53:20.046-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:05:05.122-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.4,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:09:20.973-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TLCTO": [
+      {
+        "fecha_hora": "2026-12-30T11:14:50.863-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 171240.0,
+        "nominales": 11679,
+        "lado": "COMPRA"
+      }
+    ],
+    "TLCXD": [
+      {
+        "fecha_hora": "2026-12-30T15:41:28.718-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.0,
+        "nominales": 11560,
+        "lado": "COMPRA"
+      }
+    ],
+    "TSC3D": [
+      {
+        "fecha_hora": "2026-12-30T16:55:50.473-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 113.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TSC4D": [
+      {
+        "fecha_hora": "2026-12-30T11:50:45.322-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.4,
+        "nominales": 23000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:55:57.507-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.95,
+        "nominales": 23000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:55.37-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.95,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:52:39.078-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.9,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:20:22.13-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.75,
+        "nominales": 15000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:31:09.826-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.95,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:35:43.697-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.9,
+        "nominales": 14000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:00:05.251-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.5,
+        "nominales": 13000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:51:00.644-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.4,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      }
+    ],
+    "TSC4O": [
+      {
+        "fecha_hora": "2026-12-30T12:55:42.671-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:31:09.776-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168990.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:50:45.344-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168100.0,
+        "nominales": 23000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:55:57.49-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 23000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:15.072-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:55.347-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:55:57.49-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 17000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:56:35.953-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168730.0,
+        "nominales": 17000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:50:39.594-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168100.0,
+        "nominales": 16000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:20:22.103-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168010.0,
+        "nominales": 16000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:52:39.063-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168640.0,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:31:09.808-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168990.0,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:50:39.661-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168100.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:31:09.805-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168990.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:51:00.638-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168100.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "TTC8D": [
+      {
+        "fecha_hora": "2026-12-30T12:57:06.994-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.55,
+        "nominales": 75000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:57:24.76-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.55,
+        "nominales": 75000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:57:24.76-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.55,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:41:04.045-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.5,
+        "nominales": 18988,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:57:06.992-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.5,
+        "nominales": 10211,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTC8O": [
+      {
+        "fecha_hora": "2026-12-30T15:39:33.653-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171800.0,
+        "nominales": 126066,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:39:33.652-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171700.0,
+        "nominales": 63934,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:13:00.974-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171800.0,
+        "nominales": 37931,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:49:31.241-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171700.0,
+        "nominales": 27061,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:39:42.743-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171800.0,
+        "nominales": 23934,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:25:24.971-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171700.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:26:59.99-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171700.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:39:33.651-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171700.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTC9D": [
+      {
+        "fecha_hora": "2026-12-30T14:46:50.378-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.7,
+        "nominales": 11739,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:41:41.614-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.4,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "TTC9O": [
+      {
+        "fecha_hora": "2026-12-30T12:30:28.636-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 169600.0,
+        "nominales": 17200,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:46:50.36-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 170360.0,
+        "nominales": 11739,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:41:37.848-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 168000.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTCAD": [
+      {
+        "fecha_hora": "2026-12-30T15:50:49.685-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.9,
+        "nominales": 85000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:43:06.235-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.95,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:56:30.12-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.7,
+        "nominales": 14000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:11:40.27-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTCAO": [
+      {
+        "fecha_hora": "2026-12-30T12:39:22.212-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175440.0,
+        "nominales": 11000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:36:55.068-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175460.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:11:40.262-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175430.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:53:10.692-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175970.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T17:00:06.231-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 178150.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTCDD": [
+      {
+        "fecha_hora": "2026-12-30T16:19:51.318-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.5,
+        "nominales": 105000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:19:51.318-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.5,
+        "nominales": 100000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:55:27.779-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.5,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:05:09.808-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:36:29.931-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.3,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:39:03.888-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "TTCDO": [
+      {
+        "fecha_hora": "2026-12-30T14:42:34.076-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 174520.0,
+        "nominales": 18000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:39:03.876-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 174520.0,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:39:03.876-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 174520.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VBC1D": [
+      {
+        "fecha_hora": "2026-12-30T15:47:03.789-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.5,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      }
+    ],
+    "VSCTD": [
+      {
+        "fecha_hora": "2026-12-30T11:00:36.072-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.3,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:27:47.78-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 101.95,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:27:47.78-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:27:51.058-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:30:28.22-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:47:22.159-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.3,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:00:13.962-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.2,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:23:09.68-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:53:53.535-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.85,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:54:22.262-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.85,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:54:25.201-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.8,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:54:40.317-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.8,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:02:32.987-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T17:00:22.229-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.9,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCTO": [
+      {
+        "fecha_hora": "2026-12-30T11:09:21.503-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 167910.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:53:53.398-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166570.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:53:53.583-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166560.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:53:55.054-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166560.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCUO": [
+      {
+        "fecha_hora": "2026-12-30T12:27:17.097-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175500.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCVD": [
+      {
+        "fecha_hora": "2026-12-30T12:17:57.449-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 23000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:46:36.766-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.8,
+        "nominales": 22000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:37:06.214-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:05:22.277-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:32:51.505-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:00:06.68-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 19000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:22:03.536-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.2,
+        "nominales": 16000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:04:02.825-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:08:28.382-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 16000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:46:40.36-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.8,
+        "nominales": 16000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:59:21.225-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.7,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:37:51.248-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.35,
+        "nominales": 13000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:28:56.444-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:46:45.459-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.8,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:47:44.295-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.4,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:56.284-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:08:28.383-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:30:08.678-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:46:49.262-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.8,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:34:19.319-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:53:48.677-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.6,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:44:55.488-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:29:39.721-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.3,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:24:16.78-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 106.5,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCVO": [
+      {
+        "fecha_hora": "2026-12-30T11:47:44.236-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174110.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:56.204-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174570.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:30:08.663-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174730.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:29:39.716-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 176350.0,
+        "nominales": 11000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:02:19.241-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174490.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:05:15.009-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 174300.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:44:55.466-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 175320.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:29:39.718-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 176420.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCXD": [
+      {
+        "fecha_hora": "2026-12-30T12:01:59.419-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.45,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:38:51.985-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:39:00.522-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:37:00.585-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:48:29.575-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.42,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "VSCXO": [
+      {
+        "fecha_hora": "2026-12-30T12:29:44.222-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164400.0,
+        "nominales": 195000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:16.487-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164400.0,
+        "nominales": 95000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:19.488-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164400.0,
+        "nominales": 95000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:29:51.265-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164400.0,
+        "nominales": 95000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:12:30.622-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164660.0,
+        "nominales": 45000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:16:10.638-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164400.0,
+        "nominales": 42000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:49:56.597-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165500.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:02:25.035-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 164000.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:49:54.706-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165500.0,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:37:00.591-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165840.0,
+        "nominales": 10000,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:48:29.581-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164750.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "XMC1D": [
+      {
+        "fecha_hora": "2026-12-30T11:43:35.151-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.7,
+        "nominales": 26896,
+        "lado": "VENTA"
+      }
+    ],
+    "XMC1O": [
+      {
+        "fecha_hora": "2026-12-30T15:01:45.992-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173500.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:01:45.99-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172470.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:01:46-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 173500.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:03:04.842-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172460.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:08:19.046-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172410.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:08:19.058-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172410.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "XMC3O": [
+      {
+        "fecha_hora": "2026-12-30T11:27:32.769-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 164500.0,
+        "nominales": 90400,
+        "lado": "DESCONOCIDO"
+      }
+    ],
+    "YFCJD": [
+      {
+        "fecha_hora": "2026-12-30T10:43:11.848-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "YFCLD": [
+      {
+        "fecha_hora": "2026-12-30T11:48:46.864-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 102.55,
+        "nominales": 12030,
+        "lado": "VENTA"
+      }
+    ],
+    "YFCLO": [
+      {
+        "fecha_hora": "2026-12-30T11:48:46.845-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 166250.0,
+        "nominales": 12030,
+        "lado": "VENTA"
+      }
+    ],
+    "YM34D": [
+      {
+        "fecha_hora": "2026-12-30T16:48:30.906-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 93910,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:25:19.386-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 107.95,
+        "nominales": 32375,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:52:00.686-03:00",
+        "plazo": "CI",
+        "moneda": "USD",
+        "precio": 108.3,
+        "nominales": 19990,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:25:19.389-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:18:13.329-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 109.5,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:26:43.204-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 109.65,
+        "nominales": 12108,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:25:19.396-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 109.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:45:11.361-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "YM38D": [
+      {
+        "fecha_hora": "2026-12-30T12:31:45.467-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.35,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:39:43.611-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 16680,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:04:30.188-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 13682,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:29:38.85-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 104.2,
+        "nominales": 11851,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:31:45.474-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 105.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "YM38O": [
+      {
+        "fecha_hora": "2026-12-30T12:16:18.583-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172000.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:29:38.676-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 172350.0,
+        "nominales": 11851,
+        "lado": "COMPRA"
+      }
+    ],
+    "YM39D": [
+      {
+        "fecha_hora": "2026-12-30T14:12:08.201-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.35,
+        "nominales": 18014,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:32.857-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.5,
+        "nominales": 12792,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:12:08.202-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.35,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:21:05.827-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.3,
+        "nominales": 11000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:12:02.238-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.4,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:21:54.255-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:24:44.033-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 110.25,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "YM40D": [
+      {
+        "fecha_hora": "2026-12-30T15:29:49.316-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.5,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:31:07.713-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 103.5,
+        "nominales": 17333,
+        "lado": "COMPRA"
+      }
+    ],
+    "YM41D": [
+      {
+        "fecha_hora": "2026-12-30T14:21:25.303-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.15,
+        "nominales": 50000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:01:23.561-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:01:46.192-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 30000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:09:32.867-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 25706,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:03:20.655-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:10:36.129-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 25000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:09:32.866-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 24294,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:01:30.938-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:05:23.873-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 20000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:49:29.703-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 19533,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:03:30.296-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 18000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:18.331-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:31.276-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:52.76-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.75,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:01:37.047-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:02:01.923-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:06:39.66-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "YM41O": [
+      {
+        "fecha_hora": "2026-12-30T11:59:21.6-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:34.768-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:59:52.857-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 168000.0,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "YM42D": [
+      {
+        "fecha_hora": "2026-12-30T13:26:04.402-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.05,
+        "nominales": 100000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.247-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 64845,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.249-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 61011,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.25-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 61009,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:58:56.749-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 43585,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:31:18.42-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.1,
+        "nominales": 25640,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:48:46.916-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.248-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 23196,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:23.891-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 20880,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:18.929-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 20154,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:15:38.561-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.8,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:52:22.78-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.9,
+        "nominales": 20000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:43:57.471-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 19797,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:59:07.259-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 18612,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:18.934-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 18554,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:18.932-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 18553,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:43:57.472-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 18481,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:23.893-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 18431,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:23.892-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 18427,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:44:56.078-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 18374,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:44:48.756-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 17748,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:45:45.199-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 17045,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:39:00.714-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 14324,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:45:33.395-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 13874,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:39:00.716-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 13528,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:39:00.717-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 13525,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:26:04.826-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 102.0,
+        "nominales": 12326,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:15:38.561-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.75,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:17:09.329-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:17:09.331-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:39:00.712-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.243-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:40:02.246-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:43:57.469-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:18.926-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:18.928-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:23.888-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:44:23.89-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 101.7,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "YM44D": [
+      {
+        "fecha_hora": "2026-12-30T12:25:32.878-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.87,
+        "nominales": 18900,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:34:46.261-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:54:13.143-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:20:29.92-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 15000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:58:23.002-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 12622,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:05:47.454-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.25,
+        "nominales": 12037,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:43:10.007-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.2,
+        "nominales": 12004,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:05:47.086-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.84,
+        "nominales": 12000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T10:57:37.885-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.82,
+        "nominales": 10883,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:54:56.535-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.9,
+        "nominales": 10370,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:56:37.036-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.9,
+        "nominales": 10370,
+        "lado": "DESCONOCIDO"
+      },
+      {
+        "fecha_hora": "2026-12-30T11:09:01.662-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.05,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:18:18.15-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 99.91,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:53:59.064-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 100.15,
+        "nominales": 10000,
+        "lado": "VENTA"
+      }
+    ],
+    "YM44O": [
+      {
+        "fecha_hora": "2026-12-30T13:03:58.573-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165500.0,
+        "nominales": 43109,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:31:18.498-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165500.0,
+        "nominales": 39000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:32:48.939-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165500.0,
+        "nominales": 39000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:46:08.439-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165200.0,
+        "nominales": 33570,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:15:20.884-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165200.0,
+        "nominales": 26000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:43:09.989-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166600.0,
+        "nominales": 12004,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:45:08.396-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 166600.0,
+        "nominales": 12004,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:16:04.244-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 165200.0,
+        "nominales": 12000,
+        "lado": "VENTA"
+      }
+    ],
+    "YMCIO": [
+      {
+        "fecha_hora": "2026-12-30T12:10:16.051-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 126020.0,
+        "nominales": 15870,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T12:10:16.056-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 125500.0,
+        "nominales": 15870,
+        "lado": "COMPRA"
+      }
+    ],
+    "YMCXD": [
+      {
+        "fecha_hora": "2026-12-30T14:26:23.174-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.3,
+        "nominales": 10000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T16:07:35.579-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 111.35,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ],
+    "YMCXO": [
+      {
+        "fecha_hora": "2026-12-30T15:25:40.843-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 183500.0,
+        "nominales": 20938,
+        "lado": "VENTA"
+      }
+    ],
+    "YMCYO": [
+      {
+        "fecha_hora": "2026-12-30T13:33:59.728-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171000.0,
+        "nominales": 135211,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:36:02.168-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171350.0,
+        "nominales": 50000,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T14:37:51.314-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171800.0,
+        "nominales": 24350,
+        "lado": "VENTA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:36:02.17-03:00",
+        "plazo": "24hs",
+        "moneda": "ARS",
+        "precio": 171350.0,
+        "nominales": 12455,
+        "lado": "VENTA"
+      }
+    ],
+    "YMCZD": [
+      {
+        "fecha_hora": "2026-12-30T15:47:35.117-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 23226,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:47:35.116-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 19714,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:31:50.129-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 17950,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:31:50.13-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 12000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T15:20:48.573-03:00",
+        "plazo": "24hs",
+        "moneda": "USD",
+        "precio": 108.1,
+        "nominales": 11183,
+        "lado": "VENTA"
+      }
+    ],
+    "ZZC1O": [
+      {
+        "fecha_hora": "2026-12-30T14:28:19.387-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 170000.0,
+        "nominales": 25000,
+        "lado": "COMPRA"
+      },
+      {
+        "fecha_hora": "2026-12-30T13:42:52.332-03:00",
+        "plazo": "CI",
+        "moneda": "ARS",
+        "precio": 170000.0,
+        "nominales": 10000,
+        "lado": "COMPRA"
+      }
+    ]
+  }
+}
